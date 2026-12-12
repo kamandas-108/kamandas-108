@@ -1,5 +1,5 @@
 # 💫 About Me:
-B. Tech CSIT undergraduate at ITER, SOA (2025-29).<br>Core Member (Tech Team) at Google Developer Group on Campus ITER.<br>Artist & Graphic Designer at Srishti: Brushing the Beyond.<br>Teacher at JAAGO. Ex-Captain at NSS.
+🎓 B. Tech CSIT undergraduate at ITER, SOA (2025-29).<br>💻 Core Member (Tech Team) at Google Developer Group on Campus ITER.<br>🎨 Artist & Graphic Designer at Srishti: Brushing the Beyond.<br>💼 Core Member at Innovation & Entrepreneurship Cell<br>📖 Teacher at JAAGO.🙋 Ex-Captain at NSS.
 
 
 ## 🌐 Socials:
