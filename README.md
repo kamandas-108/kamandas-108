@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B. Tech CSIT undergraduate at ITER, SOA (2025-29).<br>💻 Core Member (Tech Team) at Google Developer Group on Campus ITER.<br>🎨 Artist & Graphic Designer at Srishti: Brushing the Beyond.<br>💼 Member at Innovation & Entrepreneurship Cell<br>
+🎓 B. Tech CSIT undergraduate at ITER, SOA (2025-29).<br>💻 Core Member (Tech Team) at Google Developer Group on Campus ITER.<br>🎨 Artist & Graphic Designer at Srishti: Brushing the Beyond.<br>💼 Member at Innovation & Entrepreneurship Cell.<br>
 
 
 ## 🌐 Socials:
